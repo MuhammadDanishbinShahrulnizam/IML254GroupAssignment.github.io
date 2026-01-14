@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Royal Classics Cafe | Location</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+
+<style>
+body{
+    margin:0;
+    font-family:'Poppins', sans-serif;
+    background:#e6dccb;
+}
+
+/* ===== NAVBAR (IDENTICAL TO HOME) ===== */
+.navbar{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    padding:15px 40px;
+    background:rgba(64,120,90,0.95);
+    position:sticky;
+    top:0;
+    z-index:100;
+}
+
+.nav-left{
+    display:flex;
+    align-items:center;
+}
+
+.logo-circle{
+    width:55px;
+    height:55px;
+    border-radius:50%;
+    overflow:hidden;
+    border:3px solid white;
+    margin-right:15px;
+    background:white;
+}
+
+.logo-circle img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+}
+
+.nav-left h1{
+    margin:0;
+    font-family:'Playfair Display', serif;
+    color:white;
+    font-size:26px;
+}
+
+.navbar a{
+    color:white;
+    text-decoration:none;
+    font-size:15px;
+    padding:8px 12px;
+    border-radius:6px;
+    display:block;
+}
+
+.navbar a:hover{
+    background:rgba(255,255,255,0.2);
+}
+
+.nav-menu{
+    display:flex;
+    align-items:center;
+}
+
+/* ===== DROPDOWN ===== */
+.dropdown{
+    position:relative;
+}
+
+.dropdown-content{
+    display:none;
+    position:absolute;
+    top:100%;
+    left:0;
+    background:#ffffff;
+    min-width:220px;
+    border-radius:10px;
+    box-shadow:0 8px 18px rgba(0,0,0,0.2);
+    overflow:hidden;
+}
+
+.dropdown-content a{
+    color:#4a3f33;
+    padding:12px 16px;
+}
+
+.dropdown-content a:hover{
+    background:#f2ece3;
+}
+
+.dropdown:hover .dropdown-content{
+    display:block;
+}
+
+/* ===== MAIN CONTAINER ===== */
+.container{
+    padding:40px;
+    background:rgba(255,255,255,0.55);
+    min-height:calc(100vh - 80px);
+}
+
+/* ===== TITLE ===== */
+.page-title{
+    text-align:center;
+    margin-bottom:30px;
+}
+
+.page-title h2{
+    font-family:'Playfair Display', serif;
+    font-size:40px;
+    color:#4b3b2a;
+}
+
+/* ===== LOCATION BOX ===== */
+.location-box{
+    max-width:1000px;
+    margin:auto;
+    background:#f7f2ea;
+    padding:35px;
+    border-radius:22px;
+    box-shadow:0 6px 14px rgba(0,0,0,0.15);
+}
+
+.location-grid{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:30px;
+}
+
+.info h3{
+    font-family:'Playfair Display', serif;
+    color:#4b3b2a;
+    margin-bottom:10px;
+}
+
+.info p{
+    color:#4a3f33;
+    line-height:1.7;
+}
+
+/* ===== MAP ===== */
+.map iframe{
+    width:100%;
+    height:320px;
+    border:0;
+    border-radius:15px;
+}
+
+/* ===== FOOTER ===== */
+.footer{
+    text-align:center;
+    padding:15px;
+    background:#e0d4c2;
+    color:#4a3f33;
+}
+
+/* ===== RESPONSIVE ===== */
+@media(max-width:768px){
+    .location-grid{
+        grid-template-columns:1fr;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- ===== HEADER ===== -->
+<div class="navbar">
+    <div class="nav-left">
+        <div class="logo-circle">
+            <img src="logo.jpeg" alt="Cafe Logo">
+        </div>
+        <h1>Royal Classics Cafe</h1>
+    </div>
+
+    <div class="nav-menu">
+        <a href="index.html">Home</a>
+
+        <div class="dropdown">
+            <a href="aboutus.html">About Us</a>
+            <div class="dropdown-content">
+                <a href="missionandvision.html">Mission & Vision</a>
+                <a href="organizationchart.html">Organization Chart</a>
+                <a href="socialmedia.html">Social Media</a>
+                <a href="group.html">Group Members</a>
+            </div>
+        </div>
+
+        <div class="dropdown">
+            <a href="menu.html">Menu</a>
+            <div class="dropdown-content">
+                <a href="maindishes.html">Main Dishes</a>
+                <a href="dessert.html">Dessert</a>
+                <a href="beverage.html">Beverage</a>
+            </div>
+        </div>
+
+        <div class="dropdown">
+            <a href="onlineorder.html">Online Order</a>
+            <div class="dropdown-content">
+                <a href="reservation.html">Reservation</a>
+            </div>
+        </div>
+
+        <a href="location.html">Location</a>
+        <a href="reviews.html">Reviews</a>
+        <a href="foodgallery.html">Food Gallery</a>
+        <a href="contactus.html">Contact Us</a>
+    </div>
+</div>
+
+<!-- ===== CONTENT ===== -->
+<div class="container">
+
+<div class="page-title">
+    <h2>Our Location</h2>
+    <p>Visit us and enjoy a classic dining experience</p>
+</div>
+
+<div class="location-box">
+    <div class="location-grid">
+
+        <!-- INFO -->
+        <div class="info">
+            <h3>Royal Classics Cafe</h3>
+            <p>
+                 <strong>Address:</strong><br>
+                No. 25, Jalan Harmoni 3,<br>
+                43000 Kajang,<br>
+                Selangor, Malaysia
+            </p>
+
+            <p>
+                 <strong>Opening Hours:</strong><br>
+                Monday – Friday: 10:00 AM – 10:00 PM<br>
+                Saturday – Sunday: 9:00 AM – 11:00 PM
+            </p>
+
+            <p>
+                 <strong>Phone:</strong> 011-1107-1568(Ariff)<br>
+                 <strong>Email:</strong> royalclassicscafe@gmail.com
+            </p>
+        </div>
+
+        <!-- MAP -->
+        <div class="map">
+            <iframe 
+                src="https://www.google.com/maps?q=Kajang%20Selangor&output=embed"
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
+        </div>
+
+    </div>
+</div>
+
+</div>
+
+<div class="footer">
+© 2026 Royal Classics Cafe. All Rights Reserved.
+</div>
+
+</body>
+</html>

@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Royal Classics Cafe | Contact Us</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+
+<style>
+body{
+    margin:0;
+    font-family:'Poppins', sans-serif;
+    background-color:#e6dccb;
+}
+
+/* ===== TOP NAVIGATION BAR ===== */
+.navbar{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    padding:15px 40px;
+    background:rgba(64,120,90,0.95);
+    position:sticky;
+    top:0;
+    z-index:100;
+}
+
+.nav-left{
+    display:flex;
+    align-items:center;
+}
+
+.logo-circle{
+    width:55px;
+    height:55px;
+    border-radius:50%;
+    overflow:hidden;
+    border:3px solid white;
+    margin-right:15px;
+    background:white;
+}
+
+.logo-circle img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+}
+
+.nav-left h1{
+    margin:0;
+    font-family:'Playfair Display', serif;
+    color:white;
+    font-size:26px;
+}
+
+.navbar a{
+    color:white;
+    text-decoration:none;
+    font-size:15px;
+    padding:8px 12px;
+    border-radius:6px;
+    display:block;
+}
+
+.navbar a:hover{
+    background:rgba(255,255,255,0.2);
+}
+
+/* ===== DROPDOWN MENU ===== */
+.nav-menu{
+    display:flex;
+    align-items:center;
+}
+
+.dropdown{
+    position:relative;
+}
+
+.dropdown-content{
+    display:none;
+    position:absolute;
+    top:100%;
+    left:0;
+    background:#ffffff;
+    min-width:220px;
+    border-radius:10px;
+    box-shadow:0 8px 18px rgba(0,0,0,0.2);
+    overflow:hidden;
+}
+
+.dropdown-content a{
+    color:#4a3f33;
+    padding:12px 16px;
+}
+
+.dropdown-content a:hover{
+    background:#f2ece3;
+}
+
+.dropdown:hover .dropdown-content{
+    display:block;
+}
+
+/* ===== MAIN CONTAINER ===== */
+.container{
+    background:rgba(255,255,255,0.55);
+    backdrop-filter:blur(4px);
+    padding:40px;
+    min-height:calc(100vh - 80px);
+}
+
+/* ===== CONTENT BOX ===== */
+.content-box{
+    background:#f7f2ea;
+    padding:40px;
+    border-radius:22px;
+    box-shadow:0 6px 14px rgba(0,0,0,0.15);
+    max-width:900px;
+    margin:0 auto 40px;
+}
+
+.content-box h3{
+    font-family:'Playfair Display', serif;
+    font-size:30px;
+    margin-bottom:20px;
+    color:#4b3b2a;
+    text-align:center;
+}
+
+/* ===== TABLE STYLE ===== */
+table{
+    width:100%;
+    border-collapse:collapse;
+}
+
+th{
+    background:#d8cbb7;
+    padding:14px;
+    font-size:18px;
+    text-align:left;
+    color:#4b3b2a;
+}
+
+td{
+    padding:14px;
+    font-size:16px;
+    color:#4a3f33;
+    border-top:1px solid #ccc;
+}
+
+/* Email links */
+.email-link{
+    color:#40785a;
+    font-weight:500;
+    text-decoration:none;
+}
+
+.email-link:hover{
+    text-decoration:underline;
+}
+
+/* ===== FOOTER ===== */
+.footer{
+    text-align:center;
+    font-size:14px;
+    padding:15px;
+    color:#4a3f33;
+    background:#e0d4c2;
+}
+</style>
+</head>
+
+<body>
+
+<!-- ===== TOP MENU ===== -->
+<div class="navbar">
+    <div class="nav-left">
+        <div class="logo-circle">
+            <img src="logo.jpeg" alt="Cafe Logo">
+        </div>
+        <h1>Royal Classics Cafe</h1>
+    </div>
+
+    <div class="nav-menu">
+        <a href="index.html">Home</a>
+
+        <div class="dropdown">
+            <a href="aboutus.html">About Us</a>
+            <div class="dropdown-content">
+                <a href="missionandvision.html">Mission & Vision</a>
+                <a href="organizationchart.html">Organization Chart</a>
+                <a href="socialmedia.html">Social Media</a>
+                <a href="group.html">Group Members</a>
+            </div>
+        </div>
+
+        <div class="dropdown">
+            <a href="menu.html">Menu</a>
+            <div class="dropdown-content">
+                <a href="maindishes.html">Main Dishes</a>
+                <a href="dessert.html">Dessert</a>
+                <a href="beverage.html">Beverage</a>
+            </div>
+        </div>
+
+        <div class="dropdown">
+            <a href="onlineorder.html">Online Order</a>
+            <div class="dropdown-content">
+                <a href="reservation.html">Reservation</a>
+            </div>
+        </div>
+
+        <a href="location.html">Location</a>
+        <a href="reviews.html">Reviews</a>
+        <a href="foodgallery.html">Food Gallery</a>
+        <a href="contactus.html">Contact Us</a>
+    </div>
+</div>
+
+<!-- ===== MAIN CONTENT ===== -->
+<div class="container">
+
+    <!-- PHONE TABLE -->
+    <div class="content-box">
+        <h3>Company Phone Numbers</h3>
+        <table>
+            <tr>
+                <th>Department</th>
+                <th>Phone Number</th>
+            </tr>
+            <tr>
+                <td>RoyalClassicsCafe Handling Services</td>
+                <td>+60 19-442-7276(Danish) / +60 11-1141-4069(Isyraf)</td>
+            </tr>
+            <tr>
+                <td>RoyalClassicsCafe Customer Services</td>
+                <td>+60 11-1107-1568(Ariff)</td>
+            </tr>
+        </table>
+    </div>
+
+    <!-- EMAIL TABLE (CLICKABLE) -->
+    <div class="content-box">
+        <h3>Email Contacts</h3>
+        <table>
+            <tr>
+                <th>Purpose</th>
+                <th>Email Address</th>
+            </tr>
+            <tr>
+                <td>General Enquiries</td>
+                <td>
+                    <a class="email-link" href="https://docs.google.com/document/d/1-con5japrHv62E6n-SiybS7eXfdRzuFEzmvJcRNAINQ/edit?tab=t.0">
+                        royalclassiccafe@gmail.com
+                    </a>
+                </td>
+            </tr>
+            <tr>
+                <td>Online Orders</td>
+                <td>
+                    <a class="email-link" href="https://docs.google.com/spreadsheets/d/1xA2uGq7Tym16cX5WBb3J6ZX4dhWCUzlR5Tb7fh4gjSg/edit?usp=drive_link">
+                        royalclassicscafe@gmail.com (Online Order Section)
+                    </a>
+                </td>
+            </tr>
+        </table>
+    </div>
+
+    <!-- PERSON IN CHARGE TABLE -->
+    <div class="content-box">
+        <h3>Contact Persons In Charge</h3>
+        <table>
+            <tr>
+                <th>Name</th>
+                <th>Position</th>
+            </tr>
+            <tr>
+                <td>Muhammad Isyraf Luqman bin Mohd Kamal</td>
+                <td>RoyalClassicsCafe Handling Services(Assist)</td>
+            </tr>
+            <tr>
+                <td>Muhammad Ariff Ihsan bin Rohaya@Yahaya</td>
+                <td>RoyalClassicsCafe Customer Services Handling</td>
+            </tr>
+        </table>
+    </div>
+
+</div>
+
+<!-- ===== FOOTER ===== -->
+<div class="footer">
+    © 2026 Royal Classics Cafe. All Rights Reserved.
+</div>
+
+</body>
+</html>

@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Royal Classics Cafe | Reviews</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+
+<style>
+body{
+    margin:0;
+    font-family:'Poppins', sans-serif;
+    background-color:#e6dccb;
+}
+
+
+.navbar{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    padding:15px 40px;
+    background:rgba(64,120,90,0.95);
+    position:sticky;
+    top:0;
+    z-index:100;
+}
+
+.nav-left{
+    display:flex;
+    align-items:center;
+}
+
+.logo-circle{
+    width:55px;
+    height:55px;
+    border-radius:50%;
+    overflow:hidden;
+    border:3px solid white;
+    margin-right:15px;
+    background:white;
+}
+
+.logo-circle img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+}
+
+.nav-left h1{
+    margin:0;
+    font-family:'Playfair Display', serif;
+    color:white;
+    font-size:26px;
+}
+
+.navbar a{
+    color:white;
+    text-decoration:none;
+    font-size:15px;
+    padding:8px 12px;
+    border-radius:6px;
+    display:block;
+}
+
+.navbar a:hover{
+    background:rgba(255,255,255,0.2);
+}
+
+/* ===== DROPDOWN ===== */
+.nav-menu{
+    display:flex;
+    align-items:center;
+}
+
+.dropdown{
+    position:relative;
+}
+
+.dropdown-content{
+    display:none;
+    position:absolute;
+    top:100%;
+    left:0;
+    background:#ffffff;
+    min-width:220px;
+    border-radius:10px;
+    box-shadow:0 8px 18px rgba(0,0,0,0.2);
+    overflow:hidden;
+}
+
+.dropdown-content a{
+    color:#4a3f33;
+    padding:12px 16px;
+}
+
+.dropdown-content a:hover{
+    background:#f2ece3;
+}
+
+.dropdown:hover .dropdown-content{
+    display:block;
+}
+
+
+.container{
+    background:rgba(255,255,255,0.55);
+    backdrop-filter:blur(4px);
+    padding:40px;
+    min-height:calc(100vh - 80px);
+}
+
+
+.page-header{
+    background:#f7f2ea;
+    padding:50px;
+    border-radius:22px;
+    box-shadow:0 6px 14px rgba(0,0,0,0.15);
+    max-width:900px;
+    margin:0 auto 40px;
+    text-align:center;
+}
+
+.page-header h2{
+    font-family:'Playfair Display', serif;
+    font-size:42px;
+    color:#4b3b2a;
+    margin-bottom:15px;
+}
+
+.page-header p{
+    font-size:18px;
+    color:#4a3f33;
+}
+
+
+.review-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit, minmax(260px, 1fr));
+    gap:25px;
+    max-width:900px;
+    margin:0 auto;
+}
+
+.review-card{
+    background:#ffffff;
+    padding:30px;
+    border-radius:22px;
+    box-shadow:0 6px 14px rgba(0,0,0,0.15);
+}
+
+.review-card h3{
+    font-size:18px;
+    margin-bottom:5px;
+    color:#4b3b2a;
+}
+
+.stars{
+    color:#f4b400;
+    font-size:18px;
+    margin-bottom:10px;
+}
+
+.review-card p{
+    font-size:16px;
+    line-height:1.6;
+    color:#4a3f33;
+}
+
+
+.footer{
+    text-align:center;
+    font-size:14px;
+    padding:15px;
+    color:#4a3f33;
+    background:#e0d4c2;
+}
+</style>
+</head>
+
+<body>
+
+
+<div class="navbar">
+    <div class="nav-left">
+        <div class="logo-circle">
+            <img src="logo.jpeg" alt="Cafe Logo">
+        </div>
+        <h1>Royal Classics Cafe</h1>
+    </div>
+
+    <div class="nav-menu">
+        <a href="index.html">Home</a>
+
+        <div class="dropdown">
+            <a href="aboutus.html">About Us</a>
+            <div class="dropdown-content">
+                <a href="missionandvision.html">Mission & Vision</a>
+                <a href="organizationchart.html">Organization Chart</a>
+                <a href="socialmedia.html">Social Media</a>
+                <a href="group.html">Group Members</a>
+            </div>
+        </div>
+
+        <div class="dropdown">
+            <a href="menu.html">Menu</a>
+            <div class="dropdown-content">
+                <a href="maindishes.html">Main Dishes</a>
+                <a href="dessert.html">Dessert</a>
+                <a href="beverage.html">Beverage</a>
+            </div>
+        </div>
+
+        <div class="dropdown">
+            <a href="onlineorder.html">Online Order</a>
+            <div class="dropdown-content">
+                <a href="reservation.html">Reservation</a>
+            </div>
+        </div>
+
+        <a href="location.html">Location</a>
+        <a href="reviews.html">Reviews</a>
+        <a href="foodgallery.html">Food Gallery</a>
+        <a href="contactus.html">Contact Us</a>
+    </div>
+</div>
+
+
+<div class="container">
+
+    <div class="page-header">
+        <h2>Customer Reviews</h2>
+        <p>What our customers say about us</p>
+    </div>
+
+    <div class="review-grid">
+
+        <div class="review-card">
+            <h3>Aisyah </h3>
+            <div class="stars">★★★★★</div>
+            <p>
+                The food was delicious and the atmosphere was very cozy.
+                I really enjoyed my time at Royal Classics Cafe.
+            </p>
+        </div>
+
+        <div class="review-card">
+            <h3>Danial </h3>
+            <div class="stars">★★★★☆</div>
+            <p>
+                Great service and friendly staff. The desserts are highly recommended!
+            </p>
+        </div>
+
+        <div class="review-card">
+            <h3>Yaakob </h3>
+            <div class="stars">★★★★★</div>
+            <p>
+                A perfect place to relax and enjoy quality meals with friends and family.
+            </p>
+        </div>
+
+    </div>
+
+</div>
+
+
+<div class="footer">
+    © 2026 Royal Classics Cafe. All Rights Reserved.
+</div>
+
+</body>
+</html>

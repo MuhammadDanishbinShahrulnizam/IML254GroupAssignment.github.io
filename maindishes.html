@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Royal Classics Cafe | Main Dishes</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+
+<style>
+
+body{
+    margin:0;
+    font-family:'Poppins', sans-serif;
+    background-color:#e6dccb;
+    min-height:100vh;
+    display:flex;
+    flex-direction:column;
+}
+
+
+.navbar{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    padding:15px 40px;
+    background:rgba(64,120,90,0.95);
+    position:sticky;
+    top:0;
+    z-index:100;
+}
+
+.nav-left{
+    display:flex;
+    align-items:center;
+}
+
+.logo-circle{
+    width:55px;
+    height:55px;
+    border-radius:50%;
+    overflow:hidden;
+    border:3px solid white;
+    margin-right:15px;
+    background:white;
+}
+
+.logo-circle img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+}
+
+.nav-left h1{
+    margin:0;
+    font-family:'Playfair Display', serif;
+    color:white;
+    font-size:26px;
+}
+
+.nav-menu{
+    display:flex;
+    align-items:center;
+}
+
+.navbar a{
+    color:white;
+    text-decoration:none;
+    font-size:15px;
+    padding:8px 12px;
+    border-radius:6px;
+}
+
+.navbar a:hover{
+    background:rgba(255,255,255,0.2);
+}
+
+
+.dropdown{
+    position:relative;
+}
+
+.dropdown-content{
+    display:none;
+    position:absolute;
+    top:100%;
+    left:0;
+    background:#ffffff;
+    min-width:220px;
+    border-radius:10px;
+    box-shadow:0 8px 18px rgba(0,0,0,0.2);
+    overflow:hidden;
+}
+
+.dropdown-content a{
+    color:#4a3f33;
+    padding:12px 16px;
+    display:block;
+}
+
+.dropdown-content a:hover{
+    background:#f2ece3;
+}
+
+.dropdown:hover .dropdown-content{
+    display:block;
+}
+
+
+.container{
+    background:rgba(255,255,255,0.55);
+    backdrop-filter:blur(4px);
+    padding:40px;
+    flex:1; /* makes container grow to push footer down */
+}
+
+
+.page-title{
+    text-align:center;
+    margin-bottom:40px;
+}
+
+.page-title h2{
+    font-family:'Playfair Display', serif;
+    font-size:42px;
+    color:#4b3b2a;
+}
+
+.page-title p{
+    font-size:17px;
+    color:#4a3f33;
+}
+
+
+.menu-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit, minmax(260px, 1fr));
+    gap:25px;
+    max-width:1100px;
+    margin:auto;
+}
+
+.menu-item{
+    background:#f7f2ea;
+    padding:20px;
+    border-radius:18px;
+    box-shadow:0 6px 14px rgba(0,0,0,0.15);
+    text-align:center;
+}
+
+.menu-item img{
+    width:100%;
+    height:180px;
+    object-fit:cover;
+    border-radius:14px;
+    margin-bottom:15px;
+}
+
+.menu-item h3{
+    margin:10px 0 5px;
+    font-size:20px;
+    color:#4b3b2a;
+}
+
+.price{
+    margin-top:8px;
+    font-weight:500;
+    color:#40785a;
+    font-size:16px;
+}
+
+
+.footer{
+    text-align:center;
+    font-size:14px;
+    padding:15px;
+    color:#4a3f33;
+    background:#e0d4c2;
+}
+</style>
+</head>
+
+<body>
+
+
+<div class="navbar">
+    <div class="nav-left">
+        <div class="logo-circle">
+            <img src="logo.jpeg" alt="Cafe Logo">
+        </div>
+        <h1>Royal Classics Cafe</h1>
+    </div>
+
+    <div class="nav-menu">
+        <a href="index.html">Home</a>
+
+        <div class="dropdown">
+            <a href="about.html">About Us</a>
+            <div class="dropdown-content">
+                <a href="missionandvision.html">Mission & Vision</a>
+                <a href="organizationchart.html">Organization Chart</a>
+                <a href="socialmedia.html">Social Media</a>
+            </div>
+        </div>
+
+        <div class="dropdown">
+            <a href="menu.html">Menu</a>
+            <div class="dropdown-content">
+                <a href="maindishes.html">Main Dishes</a>
+                <a href="dessert.html">Dessert</a>
+                <a href="beverage.html">Beverage</a>
+            </div>
+        </div>
+
+        <div class="dropdown">
+            <a href="onlineorder.html">Online Order</a>
+            <div class="dropdown-content">
+                <a href="reservation.html">Reservation</a>
+            </div>
+        </div>
+
+        <a href="location.html">Location</a>
+        <a href="reviews.html">Reviews</a>
+        <a href="foodgallery.html">Food Gallery</a>
+        <a href="contactus.html">Contact Us</a>
+    </div>
+</div>
+
+
+<div class="container">
+
+    <div class="page-title">
+        <h2>Main Dishes</h2>
+        <p>Hearty meals crafted with tradition and passion</p>
+    </div>
+
+    <div class="menu-grid">
+
+        <div class="menu-item">
+            <img src="nasigrgdendeng.jpeg" alt="Nasi Goreng Sambal Dendeng">
+            <h3>Nasi Goreng Sambal Dendeng</h3>
+            <div class="price">RM 16.90</div>
+        </div>
+
+        <div class="menu-item">
+            <img src="canai.jpeg" alt="Roti Canai">
+            <h3>Roti Canai</h3>
+            <div class="price">RM 2.90</div>
+        </div>
+
+        <div class="menu-item">
+            <img src="nasihujanpanas.jpeg" alt="Nasi Hujan Panas Ayam Merah">
+            <h3>Nasi Hujan Panas Ayam Merah</h3>
+            <div class="price">RM 16.90</div>
+        </div>
+
+        <div class="menu-item">
+            <img src="nasilmkdaging.jpeg" alt="Nasi Lemak Daging Salai">
+            <h3>Nasi Lemak Daging Salai</h3>
+            <div class="price">RM 8.90</div>
+        </div>
+
+        <div class="menu-item">
+            <img src="laksakedah.jpeg" alt="Laksa Kedah">
+            <h3>Laksa Kedah</h3>
+            <div class="price">RM 7.90</div>
+        </div>
+
+        <div class="menu-item">
+            <img src="meetulang.jpeg" alt="Mee Kari Tulang">
+            <h3>Mee Kari Tulang</h3>
+            <div class="price">RM 12.90</div>
+        </div>
+
+        <div class="menu-item">
+            <img src="nasikerabu.jpeg" alt="Nasi Kerabu Ayam Goreng">
+            <h3>Nasi Kerabu Ayam Goreng</h3>
+            <div class="price">RM 16.90</div>
+        </div>
+
+        <div class="menu-item">
+            <img src="suptulang.jpeg" alt="Sup Tulang">
+            <h3>Sup Tulang</h3>
+            <div class="price">RM 20.90</div>
+        </div>
+
+        <div class="menu-item">
+            <img src="nasiminyak.jpeg" alt="Nasi Minyak">
+            <h3>Nasi Minyak</h3>
+            <div class="price">RM 13.90</div>
+        </div>
+
+    </div>
+
+</div>
+
+
+<div class="footer">
+    © 2026 Royal Classics Cafe. All Rights Reserved.
+</div>
+
+</body>
+</html>

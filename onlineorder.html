@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Royal Classics Cafe | Online Order</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+
+<style>
+body{
+    margin:0;
+    font-family:'Poppins', sans-serif;
+    background:#e6dccb;
+}
+
+/* ===== NAVBAR ===== */
+.navbar{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    padding:15px 40px;
+    background:rgba(64,120,90,0.95);
+    position:sticky;
+    top:0;
+    z-index:100;
+}
+
+.nav-left{
+    display:flex;
+    align-items:center;
+}
+
+.logo-circle{
+    width:55px;
+    height:55px;
+    border-radius:50%;
+    overflow:hidden;
+    border:3px solid white;
+    margin-right:15px;
+    background:white;
+}
+
+.logo-circle img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+}
+
+.nav-left h1{
+    margin:0;
+    font-family:'Playfair Display', serif;
+    color:white;
+    font-size:26px;
+}
+
+.navbar a{
+    color:white;
+    text-decoration:none;
+    font-size:15px;
+    padding:8px 12px;
+    border-radius:6px;
+}
+
+.navbar a:hover{
+    background:rgba(255,255,255,0.2);
+}
+
+.nav-menu{
+    display:flex;
+    align-items:center;
+}
+
+/* ===== DROPDOWN ===== */
+.dropdown{
+    position:relative;
+}
+
+.dropdown-content{
+    display:none;
+    position:absolute;
+    top:100%;
+    left:0;
+    background:#ffffff;
+    min-width:220px;
+    border-radius:10px;
+    box-shadow:0 8px 18px rgba(0,0,0,0.2);
+    overflow:hidden;
+}
+
+.dropdown-content a{
+    color:#4a3f33;
+    padding:12px 16px;
+    display:block;
+}
+
+.dropdown-content a:hover{
+    background:#f2ece3;
+}
+
+.dropdown:hover .dropdown-content{
+    display:block;
+}
+
+/* ===== MAIN CONTENT ===== */
+.container{
+    padding:40px;
+    background:rgba(255,255,255,0.55);
+    min-height:calc(100vh - 80px);
+}
+
+.page-title{
+    text-align:center;
+    margin-bottom:30px;
+}
+
+.page-title h2{
+    font-family:'Playfair Display', serif;
+    font-size:40px;
+    color:#4b3b2a;
+}
+
+.order-box{
+    max-width:700px;
+    margin:auto;
+    background:#f7f2ea;
+    padding:35px;
+    border-radius:22px;
+    box-shadow:0 6px 14px rgba(0,0,0,0.15);
+}
+
+label{
+    display:block;
+    margin-top:15px;
+    font-weight:500;
+}
+
+input, select{
+    width:100%;
+    padding:12px;
+    margin-top:6px;
+    border-radius:8px;
+    border:1px solid #c9bba7;
+}
+
+button{
+    margin-top:20px;
+    width:100%;
+    padding:14px;
+    background:#40785a;
+    color:white;
+    border:none;
+    border-radius:10px;
+    font-size:16px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#35664c;
+}
+
+/* ===== ORDER LIST ===== */
+.order-list{
+    margin-top:20px;
+    background:white;
+    padding:15px;
+    border-radius:12px;
+}
+.order-list ul{
+    padding:0;
+    list-style:none;
+}
+.order-list li{
+    display:flex;
+    justify-content:space-between;
+    margin-bottom:8px;
+}
+.remove{
+    background:#c0392b;
+    color:white;
+    border:none;
+    border-radius:5px;
+    padding:4px 8px;
+    cursor:pointer;
+}
+
+/* ===== POPUP ===== */
+.popup{
+    position:fixed;
+    inset:0;
+    background:rgba(0,0,0,0.5);
+    display:none;
+    justify-content:center;
+    align-items:center;
+}
+
+.popup-box{
+    background:white;
+    padding:30px;
+    border-radius:20px;
+    text-align:center;
+}
+
+/* ===== FOOTER ===== */
+.footer{
+    text-align:center;
+    padding:15px;
+    background:#e0d4c2;
+}
+</style>
+</head>
+
+<body>
+
+<!-- HEADER (Same as Reservation page) -->
+<div class="navbar">
+    <div class="nav-left">
+        <div class="logo-circle">
+            <img src="logo.jpeg" alt="Cafe Logo">
+        </div>
+        <h1>Royal Classics Cafe</h1>
+    </div>
+
+    <div class="nav-menu">
+        <a href="index.html">Home</a>
+
+        <div class="dropdown">
+            <a href="aboutus.html">About Us</a>
+            <div class="dropdown-content">
+                <a href="missionandvision.html">Mission & Vision</a>
+                <a href="organizationchart.html">Organization Chart</a>
+                <a href="socialmedia.html">Social Media</a>
+                <a href="group.html">Group Members</a>
+            </div>
+        </div>
+
+        <div class="dropdown">
+            <a href="menu.html">Menu</a>
+            <div class="dropdown-content">
+                <a href="maindishes.html">Main Dishes</a>
+                <a href="dessert.html">Dessert</a>
+                <a href="beverage.html">Beverage</a>
+            </div>
+        </div>
+
+        <div class="dropdown">
+            <a href="onlineorder.html">Online Order</a>
+            <div class="dropdown-content">
+                <a href="reservation.html">Reservation</a>
+            </div>
+        </div>
+
+        <a href="location.html">Location</a>
+        <a href="reviews.html">Reviews</a>
+        <a href="foodgallery.html">Food Gallery</a>
+        <a href="contactus.html">Contact Us</a>
+    </div>
+</div>
+
+<!-- CONTENT -->
+<div class="container">
+<div class="page-title">
+    <h2>Online Order</h2>
+    <p>Add multiple items & submit your order</p>
+</div>
+
+<div class="order-box">
+
+<label>Full Name</label>
+<input type="text" id="name" required>
+
+<label>Phone Number</label>
+<input type="tel" id="phone" required>
+
+<label>Category</label>
+<select id="category" onchange="updateItems()"></select>
+
+<label>Item</label>
+<select id="item" onchange="updatePrice()"></select>
+
+<label>Quantity</label>
+<input type="number" id="qty" value="1" min="1">
+
+<p><strong id="price">Price: RM 0.00</strong></p>
+
+<button onclick="addItem()">Add Item</button>
+
+<div class="order-list">
+    <h3>Order List</h3>
+    <ul id="cart"></ul>
+    <strong id="total">Total: RM 0.00</strong>
+</div>
+
+<button onclick="placeOrder()">Place Order</button>
+
+</div>
+</div>
+
+<!-- POPUP -->
+<div class="popup" id="popup">
+<div class="popup-box">
+    <h3> Order Submitted</h3>
+    <p>Your order has been submitted successfully.</p>
+    <button onclick="closePopup()">Close</button>
+</div>
+</div>
+
+<!-- FOOTER -->
+<div class="footer">
+© 2026 Royal Classics Cafe. All Rights Reserved.
+</div>
+
+<script>
+// MENU DATA AS ARRAYS (guarantees all items show)
+const menu = {
+  "Main Dishes": [
+    { name: "Nasi Goreng Sambal Dendeng", price: 16.9 },
+    { name: "Roti Canai", price: 2.9 },
+    { name: "Nasi Hujan Panas Ayam Merah", price: 16.9 },
+    { name: "Nasi Lemak Daging Salai", price: 8.9 },
+    { name: "Laksa Kedah", price: 7.9 },
+    { name: "Mee Kari Tulang", price: 12.9 },
+    { name: "Nasi Kerabu Ayam Goreng", price: 16.9 },
+    { name: "Sup Tulang", price: 20.9 },
+    { name: "Nasi Minyak", price: 13.9 }
+  ],
+  "Dessert": [
+    { name: "Chocolate Lava Cake", price: 9.9 },
+    { name: "Strawberry Danish", price: 10.9 },
+    { name: "Bandung Cake", price: 13.9 },
+    { name: "Rainbow Cheesecake", price: 12.9 }
+  ],
+  "Beverage": [
+    { name: "Caramel Latte", price: 7.9 },
+    { name: "Lemon Iced", price: 4.9 },
+    { name: "Teh Tarik Iced", price: 3.9 },
+    { name: "Latte", price: 8.9 },
+    { name: "Iced Lemon Tea", price: 5.0 },
+    { name: "Teh O Iced", price: 2.3 },
+    { name: "Americano", price: 5.5 },
+    { name: "Mocha", price: 8.5 },
+    { name: "Boba Tea", price: 8.0 }
+  ]
+};
+
+let cart = [];
+let total = 0;
+
+const categoryEl = document.getElementById("category");
+const itemEl = document.getElementById("item");
+const priceEl = document.getElementById("price");
+const cartEl = document.getElementById("cart");
+
+// Populate category dropdown
+for(let cat in menu){
+  const opt = document.createElement("option");
+  opt.value = cat;
+  opt.textContent = cat;
+  categoryEl.appendChild(opt);
+}
+
+// Select first category and populate items
+categoryEl.selectedIndex = 0;
+updateItems();
+
+// Update items dropdown based on category
+function updateItems(){
+  const cat = categoryEl.value;
+  itemEl.innerHTML = "";
+
+  menu[cat].forEach((itemObj, index) => {
+    const opt = document.createElement("option");
+    opt.value = index; // store index to access price later
+    opt.textContent = itemObj.name;
+    if(index === 0) opt.selected = true;
+    itemEl.appendChild(opt);
+  });
+
+  updatePrice();
+}
+
+// Update price display
+function updatePrice(){
+  const cat = categoryEl.value;
+  const idx = parseInt(itemEl.value);
+  if(!isNaN(idx)){
+    const item = menu[cat][idx];
+    priceEl.innerText = `Price: RM ${item.price.toFixed(2)}`;
+  }
+}
+
+// Add item to cart
+function addItem(){
+  const cat = categoryEl.value;
+  const idx = parseInt(itemEl.value);
+  const qty = parseInt(document.getElementById("qty").value);
+  if(isNaN(idx)) return;
+
+  const item = menu[cat][idx];
+  const subtotal = item.price * qty;
+
+  cart.push({ item: item.name, q: qty, sub: subtotal });
+  total += subtotal;
+  renderCart();
+  document.getElementById("qty").value = 1;
+}
+
+// Render cart
+function renderCart(){
+  cartEl.innerHTML = "";
+  cart.forEach((c,i)=>{
+    cartEl.innerHTML += `
+      <li>
+        ${c.item} × ${c.q} <span>RM ${c.sub.toFixed(2)} 
+        <button class="remove" onclick="deleteItem(${i})">X</button></span>
+      </li>`;
+  });
+  document.getElementById("total").innerText = `Total: RM ${total.toFixed(2)}`;
+}
+
+// Delete item
+function deleteItem(i){
+  total -= cart[i].sub;
+  cart.splice(i,1);
+  renderCart();
+}
+
+// Place order
+function placeOrder(){
+  if(cart.length==0 || !document.getElementById("name").value || !document.getElementById("phone").value){
+    alert("Please fill name, phone and add items");
+    return;
+  }
+  document.getElementById("popup").style.display = "flex";
+  cart=[]; total=0;
+  renderCart();
+}
+
+// Close popup
+function closePopup(){
+  document.getElementById("popup").style.display = "none";
+}
+</script>
+
+</body>
+</html>
